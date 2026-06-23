@@ -1,0 +1,65 @@
+# Local secrets and machine-specific tool config
+.env
+.env.*
+!.env.example
+runtime.env
+config.json
+.mcp.json
+*.pem
+*.key
+*.cert
+*token*
+*secret*
+*credential*
+
+# Signal and Beeper source data
+db.sqlite
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+index.db
+key.txt
+input/signal/*
+quickstart/input/signal/*
+!quickstart/input/signal/README.md
+
+# Generated message exports and analysis artifacts
+*.jsonl
+beeper_state.json
+quickstart/out/
+quickstart/logs/
+out/
+logs/
+bootstrap.log
+redacted_cache.json
+**/redacted_cache.json
+/analysis.html
+/beeper_analysis.html
+
+# Archives and large local bundles
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Python/local runtime artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+venv/
+.venv/
+
+# Editors and local app state
+.vscode/
+.idea/
+.idx/
+.continue/
+
+# OS noise
+.DS_Store
+Thumbs.db

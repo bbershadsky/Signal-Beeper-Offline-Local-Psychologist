@@ -1,0 +1,13 @@
+profile: balanced_best_self
+
+weights:
+  authenticity: 0.40
+  growth: 0.35
+  privacy: 0.25
+
+filters:
+  min_words_per_target: 5
+  drop_links_without_commentary: true
+  drop_extreme_conflict_threads: true
+  keep_humor_examples: true
+  keep_supportive_examples: true
